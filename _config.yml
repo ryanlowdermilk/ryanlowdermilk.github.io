@@ -67,3 +67,7 @@ manifest_background_color: FFFFFF
 manifest_short_name: RyanL
 manifest_display: standalone
 manifest_theme_color: 2196F3
+
+# Publish the Tesla Fleet API public key (dot-folders are skipped by Jekyll unless included)
+include:
+  - .well-known
